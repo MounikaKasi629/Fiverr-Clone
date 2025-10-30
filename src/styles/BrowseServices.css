@@ -1,0 +1,34 @@
+.browse-container {
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.gig-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.gig-card {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 12px;
+  flex: 1 1 200px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.gig-card button {
+  margin-top: 10px;
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.gig-card button:hover {
+  background: #2980b9;
+}

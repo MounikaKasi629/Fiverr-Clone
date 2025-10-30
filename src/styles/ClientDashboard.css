@@ -1,0 +1,138 @@
+/* 
+
+
+.client-dashboard {
+  padding: 30px;
+  background: #f7f7f7;
+  min-height: 100vh;
+}
+
+.dashboard-title {
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.dashboard-nav button {
+  margin-right: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #3498db;
+  color: white;
+}
+
+.dashboard-nav button.active {
+  background: #2980b9;
+}
+
+.dashboard-content {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.navigate-btn {
+  background: #27ae60;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.navigate-btn:hover {
+  background: #219150;
+} */
+
+
+
+/* Common dashboard styling */
+.client-dashboard, .freelancer-dashboard {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ACB6E5, #74ebd5);
+  padding: 40px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.dashboard-title {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.dashboard-nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.dashboard-nav button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #3498db;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dashboard-nav button.active, .dashboard-nav button:hover {
+  background: #2980b9;
+  transform: scale(1.05);
+}
+
+.dashboard-content-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 25px;
+  max-width: 900px;
+  margin: 0 auto;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Gig card styling */
+.gig-card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 15px;
+  background: #f9f9f9;
+  transition: all 0.3s ease;
+}
+
+.gig-card:hover {
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Add Gig form styling */
+.add-gig-form input, .add-gig-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.add-gig-form button {
+  padding: 12px 20px;
+  background: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.add-gig-form button:hover {
+  background: #2980b9;
+}
+
+/* Earnings card */
+.earnings-card {
+  text-align: center;
+  font-size: 18px;
+  color: #2c3e50;
+}

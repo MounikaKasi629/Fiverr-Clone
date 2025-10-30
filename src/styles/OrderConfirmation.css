@@ -1,0 +1,28 @@
+.order-confirmation {
+  padding: 40px;
+  background: #fff;
+  max-width: 500px;
+  margin: 50px auto;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.order-confirmation h2 {
+  color: #27ae60;
+  margin-bottom: 20px;
+}
+
+.order-confirmation button {
+  margin: 10px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  background: #3498db;
+  color: #fff;
+  cursor: pointer;
+}
+
+.order-confirmation button:hover {
+  background: #2980b9;
+}

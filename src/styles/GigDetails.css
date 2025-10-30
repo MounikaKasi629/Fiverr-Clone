@@ -1,0 +1,23 @@
+.gig-details-page {
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 50px auto;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.gig-details-page button {
+  margin-top: 15px;
+  margin-right: 10px;
+  background: #2980b9;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.gig-details-page button:hover {
+  background: #2980b9;
+}
